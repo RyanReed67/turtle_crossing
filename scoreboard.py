@@ -10,7 +10,9 @@ class Scoreboard(Turtle):
         self.hideturtle()
         self.penup()
         self.goto(-280,250)
+        self.color("white")
         self.update_scoreboard()
+
 
     def update_scoreboard(self):
         self.clear()
